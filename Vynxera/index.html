@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vynxera | Criação de Sites e Landing Pages</title>
+  <meta name="description" content="Vynxera cria sites, landing pages e lojas virtuais modernos, rápidos e que vendem.">
+  <link rel="icon" type="image/png" href="img/icone.png">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#inicio"><img src="img/icone.png" alt="Vynxera"></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#processo">Como funciona</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container">
+      <img src="img/logo.png" alt="Logo Vynxera">
+      <h1>Sites que <span class="grad">transformam visitas em clientes</span></h1>
+      <p>Criamos sites, landing pages e link trees modernos, rápidos e prontos para vender.</p>
+      <div class="actions">
+        <a href="#planos" class="btn">Ver preços</a>
+        <a href="#contato" class="btn btn-outline">Solicitar orçamento</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="container">
+      <h2 class="title">Nossos <span class="grad">Serviços</span></h2>
+      <p class="subtitle">Soluções digitais sob medida para o seu negócio</p>
+      <div class="grid">
+        <div class="card"><div class="icon">🌐</div><h3>Sites Institucionais</h3><p>Presença profissional na internet, com a cara da sua marca.</p></div>
+        <div class="card"><div class="icon">🚀</div><h3>Landing Pages</h3><p>Páginas focadas em conversão para campanhas e lançamentos.</p></div>
+        <div class="card"><div class="icon">🔗</div><h3>Link na Bio</h3><p>Página personalizada para reunir todos os seus links em um só lugar, estilo Linktree.</p></div>
+        <div class="card"><div class="icon">⚡</div><h3>SEO e Performance</h3><p>Sites rápidos e otimizados para aparecer no Google.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="processo">
+    <div class="container">
+      <h2 class="title">Como <span class="grad">funciona</span></h2>
+      <p class="subtitle">Do briefing ao site no ar</p>
+      <div class="grid">
+        <div class="step"><span>1</span><h3>Briefing</h3><p>Entendemos seu negócio e objetivos.</p></div>
+        <div class="step"><span>2</span><h3>Design</h3><p>Criamos o layout para sua aprovação.</p></div>
+        <div class="step"><span>3</span><h3>Desenvolvimento</h3><p>Programamos com tecnologia moderna.</p></div>
+        <div class="step"><span>4</span><h3>Publicação</h3><p>Seu site no ar, com suporte incluso.</p></div>
+      </div>
+    </div>
+  </section>
+
+    <section id="planos">
+    <div class="container">
+      <h2 class="title">Nossos <span class="grad">Planos</span></h2>
+      <p class="subtitle">Preço justo para tirar seu projeto do papel</p>
+      <div class="grid">
+        <div class="card plan">
+          <h3>Site Básico</h3>
+          <div class="price"><small>R$</small>199</div>
+          <ul><li>Até 3 páginas</li><li>SEO básico</li><li>Formulário de contato</li><li>Entrega em 14 dias</li></ul>
+          <a href="sitebasico.html" class="btn btn-outline">Quero este</a>
+        </div>
+        <div class="card plan featured">
+          <span class="badge">MAIS VENDIDO</span>
+          <h3>Landing Page</h3>
+          <div class="price"><small>R$</small>99</div>
+          <ul><li>1 página</li><li>Design responsivo</li><li>Integração ao WhatsApp</li><li>Entrega em 7 dias</li></ul>
+          <a href="landingpage.html" class="btn">Quero agora</a>
+        </div>
+        <div class="card plan">
+          <h3>Cárdapio Digital</h3>
+          <div class="price"><small>R$</small>149</div>
+          <ul><li>Design responsivo</li><li>Até 30 itens inclusos</li><li>Integração ao WhatsApp</li><li>Entrega em 20 dias</li></ul>
+          <a href="cardapiodigital.html" class="btn btn-outline">Quero agora</a>
+        </div>
+        <div class="card plan">
+          <h3>Link Tree</h3>
+          <div class="price"><small>R$</small>79</div>
+          <ul><li>Design responsivo</li><li>Até 5 links inclusos</li><li>Integração ao WhatsApp</li><li>Entrega em 5 dias</li></ul>
+          <a href="linktree.html" class="btn btn-outline">Quero agora</a>
+    </div>
+      </div>
+  </section>
+
+
+  <section id="contato">
+    <div class="container">
+      <h2 class="title">Vamos <span class="grad">conversar?</span></h2>
+      <p class="subtitle">Conte sobre seu projeto e receba um orçamento</p>
+      <form id="form">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" required maxlength="80">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" required>
+        <label for="tipo">Tipo de projeto</label>
+        <select id="tipo" name="tipo">
+          <option>Landing Page</option><option>Site Básico</option><option>Cárdapio Digital</option><option>Link Tree</option><option>Outro</option>
+        </select>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" required maxlength="1000"></textarea>
+        <label class="check"><input type="checkbox" required> Concordo em ser contatado(a) sobre meu orçamento.</label>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+        <p id="msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/icone.png" alt="">
+  <p>© <span id="ano"></span> Vynxera. Todos os direitos reservados.</p>
+  <p>contato@vynxera.com.br</p>
+</footer>
+
+<a class="whats" id="whats-btn" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" width="32" height="32" fill="#fff" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
